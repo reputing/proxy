@@ -1,0 +1,5 @@
+--- a/next.config.ts
++++ b/next.config.ts
+@@ -remove this line: -
+          { key: "x-frame-options", value: "SAMEORIGIN" },
++++ (delete that line entirely — the array stays, just remove that one entry)
