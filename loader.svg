@@ -31,8 +31,7 @@
   // open same-origin popup on user click (bypasses popup blocker)
   document.documentElement.addEventListener('click',function launch(){
     document.documentElement.removeEventListener('click',launch);
-    var id=Math.random().toString(36).slice(2);
-    var w=window.open('https://www.gimkit.com/question-image/'+id,'_blank');
+    var w=window.open('about:blank','_blank');
     if(!w){alert('Please allow popups for this site, then click again.');document.documentElement.addEventListener('click',launch);return;}
     var inject=function(src){
       try{w.document.open();w.document.write(src);w.document.close();}catch(e){}
