@@ -1,5 +1,5 @@
---- a/next.config.ts
-+++ b/next.config.ts
-@@ -remove this line: -
+Remove this line from felll/next.config.ts (inside the /:path* headers block):
+
           { key: "x-frame-options", value: "SAMEORIGIN" },
-+++ (delete that line entirely — the array stays, just remove that one entry)
+
+That's it. Then: npm run deploy
